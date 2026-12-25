@@ -33,16 +33,16 @@ export default function Footer() {
           <div>
             <a href="#home" className="inline-flex items-center gap-2.5 group mb-4">
               <div className="relative">
-                <div className="absolute inset-0 bg-linear-to-br from-violet-500 to-fuchsia-500 rounded-lg blur opacity-60 group-hover:opacity-100 transition-opacity" />
-                <div className="relative bg-linear-to-br from-violet-500 to-fuchsia-500 p-2 rounded-lg group-hover:scale-110 transition-transform">
+                <div className="absolute inset-0 bg-accent rounded-lg blur opacity-60 group-hover:opacity-100 transition-opacity" />
+                <div className="relative bg-accent p-2 rounded-lg group-hover:scale-110 transition-transform">
                   <Code2 className="w-4 h-4 text-white" strokeWidth={2.5} />
                 </div>
               </div>
               <div className="flex items-baseline font-display">
-                <span className="text-lg sm:text-xl font-bold text-white group-hover:text-purple-300 transition-colors">
+                <span className="text-lg sm:text-xl font-bold text-white group-hover:text-accent-soft transition-colors">
                   Daniel
                 </span>
-                <span className="text-lg sm:text-xl font-light text-purple-400 ml-1">
+                <span className="text-lg sm:text-xl font-light text-accent ml-1">
                   .dev
                 </span>
               </div>
@@ -63,7 +63,7 @@ export default function Footer() {
                 <li key={link.label}>
                   <a
                     href={link.href}
-                    className="text-gray-400 hover:text-purple-300 hover:translate-x-1 inline-block transition-all text-sm"
+                    className="text-gray-400 hover:text-accent-soft hover:translate-x-1 inline-block transition-all text-sm"
                   >
                     {link.label}
                   </a>
@@ -82,7 +82,7 @@ export default function Footer() {
             </p>
             <a
               href="#contact"
-              className="inline-block bg-linear-to-r from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 text-white px-6 py-2.5 rounded-xl text-sm font-semibold shadow-lg shadow-purple-500/20 hover:shadow-purple-500/40 transition-all duration-300"
+              className="inline-block bg-accent hover:bg-accent-strong text-white px-6 py-2.5 rounded-xl text-sm font-semibold shadow-lg shadow-accent/20 hover:shadow-accent/40 transition-all duration-300"
             >
               Contact Me
             </a>
@@ -93,7 +93,7 @@ export default function Footer() {
         <div className="border-t border-white/5 pt-7 flex flex-col sm:flex-row items-center justify-between gap-5">
           <p className="text-gray-500 text-sm flex items-center gap-1.5 flex-wrap justify-center">
             © {new Date().getFullYear()} dan.&lt;dev&gt; · Turning
-            <Coffee size={14} className="text-purple-400 inline" />
+            <Coffee size={14} className="text-accent inline" />
             coffee into code since 2024
           </p>
 
@@ -107,7 +107,7 @@ export default function Footer() {
                   target={social.href.startsWith("http") ? "_blank" : undefined}
                   rel="noopener noreferrer"
                   aria-label={social.label}
-                  className="w-9 h-9 bg-white/3 hover:bg-purple-500/15 border border-white/10 hover:border-purple-400/50 rounded-lg flex items-center justify-center transition-all duration-300 text-gray-400 hover:text-white hover:-translate-y-0.5"
+                  className="w-9 h-9 bg-white/3 hover:bg-accent/15 border border-white/10 hover:border-accent/50 rounded-lg flex items-center justify-center transition-all duration-300 text-gray-400 hover:text-white hover:-translate-y-0.5"
                 >
                   <Icon size={15} />
                 </a>
@@ -118,7 +118,7 @@ export default function Footer() {
             <a
               href="#home"
               aria-label="Back to top"
-              className="w-9 h-9 bg-linear-to-br from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 rounded-lg flex items-center justify-center transition-all duration-300 text-white shadow-lg shadow-purple-500/25 hover:-translate-y-0.5 ml-1"
+              className="w-9 h-9 bg-accent hover:bg-accent-strong rounded-lg flex items-center justify-center transition-all duration-300 text-white shadow-lg shadow-accent/25 hover:-translate-y-0.5 ml-1"
             >
               <ArrowUp size={15} />
             </a>

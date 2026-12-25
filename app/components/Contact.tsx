@@ -44,7 +44,7 @@ const socials = [
 ];
 
 const inputClasses =
-  "w-full bg-white/5 border border-white/10 focus:border-purple-400/70 focus:bg-purple-500/5 focus:ring-2 focus:ring-purple-500/20 text-white placeholder-gray-600 rounded-xl px-4 py-3 text-sm outline-none transition-all duration-300";
+  "w-full bg-white/5 border border-white/10 focus:border-accent/70 focus:bg-accent/5 focus:ring-2 focus:ring-accent/20 text-white placeholder-gray-600 rounded-xl px-4 py-3 text-sm outline-none transition-all duration-300";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -88,8 +88,8 @@ export default function Contact() {
 
   return (
     <section id="contact" className="relative py-20 sm:py-28 overflow-hidden">
-      <div className="absolute bottom-0 -left-32 w-96 h-96 bg-violet-600/10 rounded-full blur-3xl" />
-      <div className="absolute top-1/4 -right-32 w-96 h-96 bg-fuchsia-600/10 rounded-full blur-3xl" />
+      <div className="absolute bottom-0 -left-32 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
+      <div className="absolute top-1/4 -right-32 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
 
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
@@ -122,10 +122,10 @@ export default function Contact() {
                       href={item.href}
                       className="flex items-center gap-4 group p-3 -mx-3 rounded-2xl hover:bg-white/3 transition-all"
                     >
-                      <div className="w-12 h-12 bg-purple-500/10 rounded-2xl flex items-center justify-center border border-purple-500/20 group-hover:border-purple-400/50 group-hover:bg-linear-to-br group-hover:from-violet-600 group-hover:to-fuchsia-600 transition-all duration-300 shrink-0">
+                      <div className="w-12 h-12 bg-accent/10 rounded-2xl flex items-center justify-center border border-accent/20 group-hover:border-accent/50 group-hover:bg-linear-to-br group-hover:from-accent group-hover:to-accent transition-all duration-300 shrink-0">
                         <Icon
                           size={19}
-                          className="text-purple-400 group-hover:text-white transition-colors"
+                          className="text-accent group-hover:text-white transition-colors"
                         />
                       </div>
                       <div>
@@ -156,7 +156,7 @@ export default function Contact() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={social.label}
-                      className="w-11 h-11 bg-white/3 rounded-xl flex items-center justify-center border border-white/10 hover:border-purple-400/50 hover:bg-purple-500/10 hover:-translate-y-1 transition-all duration-300 text-gray-400 hover:text-white"
+                      className="w-11 h-11 bg-white/3 rounded-xl flex items-center justify-center border border-white/10 hover:border-accent/50 hover:bg-accent/10 hover:-translate-y-1 transition-all duration-300 text-gray-400 hover:text-white"
                     >
                       <Icon size={18} />
                     </a>
@@ -169,7 +169,7 @@ export default function Contact() {
           {/* Right — Contact Form */}
           <Reveal direction="right">
             <div className="relative bg-white/3 rounded-3xl p-6 sm:p-9 border border-white/5">
-              <div className="absolute inset-x-8 top-0 h-px bg-linear-to-r from-transparent via-purple-500/60 to-transparent" />
+              <div className="absolute inset-x-8 top-0 h-px bg-linear-to-r from-transparent via-accent/60 to-transparent" />
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
@@ -251,7 +251,7 @@ export default function Contact() {
                 <button
                   type="submit"
                   disabled={status === "sending"}
-                  className="w-full flex items-center justify-center gap-2 bg-linear-to-r from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 disabled:opacity-60 disabled:cursor-not-allowed text-white px-6 py-3.5 rounded-xl font-semibold shadow-lg shadow-purple-500/25 hover:shadow-purple-500/40 transition-all duration-300 text-sm sm:text-base group"
+                  className="w-full flex items-center justify-center gap-2 bg-accent hover:bg-accent-strong disabled:opacity-60 disabled:cursor-not-allowed text-white px-6 py-3.5 rounded-xl font-semibold shadow-lg shadow-accent/25 hover:shadow-accent/40 transition-all duration-300 text-sm sm:text-base group"
                 >
                   {status === "sending" ? (
                     <>
