@@ -11,6 +11,11 @@
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
   --font-display: var(--font-space-grotesk);
+  --font-hero: var(--font-bebas-neue);
+  /* One accent colour everywhere (buttons, links, highlights). */
+  --color-accent: #2fb26a;
+  --color-accent-strong: #23964f;
+  --color-accent-soft: #7fd6a4;
 }
 
 html {
@@ -26,7 +31,7 @@ body {
 }
 
 ::selection {
-  background: rgba(168, 85, 247, 0.4);
+  background: rgba(47, 178, 106, 0.4);
   color: #fff;
 }
 
@@ -42,7 +47,7 @@ body {
   border: 2px solid #050608;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #7c3aed;
+  background: #2fb26a;
 }
 
 /* ---------- Decorative backgrounds ---------- */
@@ -68,18 +73,7 @@ body {
 /* ---------- Text effects ---------- */
 
 .text-gradient {
-  background: linear-gradient(
-    100deg,
-    #a78bfa 0%,
-    #e879f9 35%,
-    #818cf8 70%,
-    #a78bfa 100%
-  );
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  animation: gradient-pan 6s linear infinite;
+  color: var(--color-accent);
 }
 
 /* ---------- Keyframes ---------- */
