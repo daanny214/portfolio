@@ -63,7 +63,7 @@ function Counter({ value, suffix }: { value: number; suffix: string }) {
 export default function About() {
   return (
     <section id="about" className="relative py-20 sm:py-28 overflow-hidden">
-      <div className="absolute top-1/3 -left-40 w-96 h-96 bg-violet-600/10 rounded-full blur-3xl" />
+      <div className="absolute top-1/3 -left-40 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
 
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
@@ -78,10 +78,10 @@ export default function About() {
           <Reveal direction="left" className="flex justify-center">
             <div className="relative">
               {/* Decorative corner frames */}
-              <div className="absolute -top-4 -left-4 w-16 h-16 border-t-2 border-l-2 border-purple-500/60 rounded-tl-3xl" />
-              <div className="absolute -bottom-4 -right-4 w-16 h-16 border-b-2 border-r-2 border-fuchsia-500/60 rounded-br-3xl" />
+              <div className="absolute -top-4 -left-4 w-16 h-16 border-t-2 border-l-2 border-accent/60 rounded-tl-3xl" />
+              <div className="absolute -bottom-4 -right-4 w-16 h-16 border-b-2 border-r-2 border-accent/60 rounded-br-3xl" />
 
-              <div className="relative w-60 h-60 sm:w-80 sm:h-80 rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-purple-500/20 group">
+              <div className="relative w-60 h-60 sm:w-80 sm:h-80 rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-accent/20 group">
                 <Image
                   src="/profile.png"
                   alt="Daniel Isiyemi"
@@ -89,12 +89,12 @@ export default function About() {
                   sizes="(min-width: 640px) 320px, 240px"
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-linear-to-t from-purple-900/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="absolute inset-0 bg-linear-to-t from-accent/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               </div>
 
               {/* Floating badge */}
               <div className="absolute -bottom-5 -right-2 sm:-right-6 animate-float">
-                <div className="flex items-center gap-2 bg-linear-to-r from-violet-600 to-fuchsia-600 text-white px-4 py-2.5 rounded-2xl font-semibold shadow-xl shadow-purple-500/30 text-sm">
+                <div className="flex items-center gap-2 bg-accent text-white px-4 py-2.5 rounded-2xl font-semibold shadow-xl shadow-accent/30 text-sm">
                   <BadgeCheck size={17} />
                   Available for hire!
                 </div>
@@ -130,8 +130,8 @@ export default function About() {
                   key={text}
                   className="flex items-center gap-3.5 text-gray-300 text-sm sm:text-base group"
                 >
-                  <span className="w-9 h-9 flex items-center justify-center rounded-xl bg-purple-500/10 border border-purple-500/20 group-hover:bg-purple-500/20 group-hover:border-purple-400/40 transition-all shrink-0">
-                    <Icon size={16} className="text-purple-400" />
+                  <span className="w-9 h-9 flex items-center justify-center rounded-xl bg-accent/10 border border-accent/20 group-hover:bg-accent/20 group-hover:border-accent/40 transition-all shrink-0">
+                    <Icon size={16} className="text-accent" />
                   </span>
                   {text}
                 </div>
@@ -141,7 +141,7 @@ export default function About() {
             <a
               href="/cv.pdf"
               download="Daniel-Isiyemi-CV.pdf"
-              className="group inline-flex items-center gap-2.5 bg-linear-to-r from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 text-white px-7 py-3.5 rounded-2xl font-semibold text-sm sm:text-base shadow-xl shadow-purple-500/25 hover:shadow-purple-500/40 hover:-translate-y-0.5 transition-all duration-300"
+              className="group inline-flex items-center gap-2.5 bg-accent hover:bg-accent-strong text-white px-7 py-3.5 rounded-2xl font-semibold text-sm sm:text-base shadow-xl shadow-accent/25 hover:shadow-accent/40 hover:-translate-y-0.5 transition-all duration-300"
             >
               <Download
                 size={18}
@@ -156,8 +156,8 @@ export default function About() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 mt-16 sm:mt-24">
           {stats.map((stat, i) => (
             <Reveal key={stat.label} delay={i * 100}>
-              <div className="group relative bg-white/3 rounded-2xl p-5 sm:p-7 text-center border border-white/5 hover:border-purple-500/40 hover:bg-purple-500/6 hover:-translate-y-1 transition-all duration-300 overflow-hidden">
-                <div className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-purple-500/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
+              <div className="group relative bg-white/3 rounded-2xl p-5 sm:p-7 text-center border border-white/5 hover:border-accent/40 hover:bg-accent/6 hover:-translate-y-1 transition-all duration-300 overflow-hidden">
+                <div className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-accent/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
                 <div className="font-display text-3xl sm:text-5xl font-bold text-gradient mb-2">
                   <Counter value={stat.value} suffix={stat.suffix} />
                 </div>

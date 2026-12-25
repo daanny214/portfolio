@@ -68,13 +68,13 @@ function SkillBars() {
             <span className="text-sm font-medium text-gray-200">
               {skill.name}
             </span>
-            <span className="font-mono text-xs text-purple-300">
+            <span className="font-mono text-xs text-accent-soft">
               {skill.level}%
             </span>
           </div>
           <div className="h-2.5 rounded-full bg-white/5 border border-white/5 overflow-hidden">
             <div
-              className="h-full rounded-full bg-linear-to-r from-violet-500 to-fuchsia-500 shimmer transition-[width] duration-1000 ease-out"
+              className="h-full rounded-full bg-accent shimmer transition-[width] duration-1000 ease-out"
               style={{
                 width: started ? `${skill.level}%` : "0%",
                 transitionDelay: `${i * 90}ms`,
@@ -90,7 +90,7 @@ function SkillBars() {
 export default function Skills() {
   return (
     <section id="skills" className="relative py-20 sm:py-28 overflow-hidden">
-      <div className="absolute top-0 right-0 w-96 h-96 bg-fuchsia-600/10 rounded-full blur-3xl" />
+      <div className="absolute top-0 right-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
 
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
@@ -103,10 +103,10 @@ export default function Skills() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10 items-start">
           {/* Left — Proficiency bars */}
           <Reveal direction="left">
-            <div className="bg-white/3 rounded-3xl p-6 sm:p-8 border border-white/5 hover:border-purple-500/30 transition-colors duration-500">
+            <div className="bg-white/3 rounded-3xl p-6 sm:p-8 border border-white/5 hover:border-accent/30 transition-colors duration-500">
               <div className="flex items-center gap-3 mb-1">
-                <span className="w-9 h-9 flex items-center justify-center rounded-xl bg-purple-500/10 border border-purple-500/20">
-                  <Gauge size={17} className="text-purple-400" />
+                <span className="w-9 h-9 flex items-center justify-center rounded-xl bg-accent/10 border border-accent/20">
+                  <Gauge size={17} className="text-accent" />
                 </span>
                 <h3 className="font-display text-lg sm:text-xl font-bold text-white">
                   Proficiency Levels
@@ -123,8 +123,8 @@ export default function Skills() {
           <div className="space-y-5">
             <Reveal direction="right">
               <div className="flex items-center gap-3 mb-1">
-                <span className="w-9 h-9 flex items-center justify-center rounded-xl bg-purple-500/10 border border-purple-500/20">
-                  <Layers size={17} className="text-purple-400" />
+                <span className="w-9 h-9 flex items-center justify-center rounded-xl bg-accent/10 border border-accent/20">
+                  <Layers size={17} className="text-accent" />
                 </span>
                 <h3 className="font-display text-lg sm:text-xl font-bold text-white">
                   Tech Stack
@@ -139,11 +139,11 @@ export default function Skills() {
               const Icon = tech.icon;
               return (
                 <Reveal key={tech.category} direction="right" delay={i * 100}>
-                  <div className="group bg-white/3 rounded-2xl p-5 border border-white/5 hover:border-purple-500/40 hover:bg-purple-500/4 hover:-translate-y-0.5 transition-all duration-300">
+                  <div className="group bg-white/3 rounded-2xl p-5 border border-white/5 hover:border-accent/40 hover:bg-accent/4 hover:-translate-y-0.5 transition-all duration-300">
                     <div className="flex items-center gap-2.5 mb-3.5">
                       <Icon
                         size={17}
-                        className="text-purple-400 group-hover:text-fuchsia-400 group-hover:scale-110 transition-all"
+                        className="text-accent group-hover:text-accent group-hover:scale-110 transition-all"
                       />
                       <h4 className="text-white font-semibold text-sm sm:text-base">
                         {tech.category}
@@ -153,7 +153,7 @@ export default function Skills() {
                       {tech.items.map((item) => (
                         <span
                           key={item}
-                          className="bg-white/5 border border-white/5 hover:border-purple-400/40 hover:bg-purple-500/15 hover:text-purple-200 text-gray-300 px-3 py-1.5 rounded-full text-xs sm:text-sm transition-all cursor-default"
+                          className="bg-white/5 border border-white/5 hover:border-accent/40 hover:bg-accent/15 hover:text-accent-soft text-gray-300 px-3 py-1.5 rounded-full text-xs sm:text-sm transition-all cursor-default"
                         >
                           {item}
                         </span>
