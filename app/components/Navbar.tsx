@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Menu, X, Code2, ArrowUpRight } from "lucide-react";
+import { Menu, X, ArrowUpRight } from "lucide-react";
 
 const navLinks = [
   { label: "Home", href: "#home", id: "home" },
@@ -44,22 +44,13 @@ export default function Navbar() {
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16 sm:h-18">
-          {/* Logo */}
-          <a href="#home" className="flex items-center gap-3 group">
-            <div className="relative">
-              <div className="absolute inset-0 bg-linear-to-br from-violet-500 to-fuchsia-500 rounded-xl blur-md opacity-60 group-hover:opacity-100 transition-opacity duration-300" />
-              <div className="relative w-10 h-10 bg-linear-to-br from-violet-500 to-fuchsia-500 rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300">
-                <Code2 className="w-5 h-5 text-white" strokeWidth={2.5} />
-              </div>
-            </div>
-            <div>
-              <p className="font-display text-base sm:text-lg font-bold text-white leading-tight group-hover:text-purple-300 transition-colors">
-                Daniel Isiyemi
-              </p>
-              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-gray-500">
-                Software Developer
-              </p>
-            </div>
+          {/* Logo: a monogram in the headline font */}
+          <a
+            href="#home"
+            aria-label="Daniel Isiyemi, back to top"
+            className="font-hero text-4xl leading-none tracking-wide text-accent drop-shadow-[0_0_12px_rgba(47,178,106,0.45)] hover:scale-105 transition-transform"
+          >
+            DI
           </a>
 
           {/* Desktop Menu */}
@@ -70,7 +61,7 @@ export default function Navbar() {
                 href={link.href}
                 className={`relative px-4 py-1.5 rounded-full text-sm font-medium transition-all duration-300 ${
                   active === link.id
-                    ? "text-white bg-purple-500/20 shadow-[inset_0_0_0_1px_rgba(168,85,247,0.3)]"
+                    ? "text-white bg-accent/20 shadow-[inset_0_0_0_1px_rgba(168,85,247,0.3)]"
                     : "text-gray-400 hover:text-white"
                 }`}
               >
@@ -82,7 +73,7 @@ export default function Navbar() {
           {/* Hire Me Button - Desktop */}
           <a
             href="#contact"
-            className="hidden md:inline-flex items-center gap-1.5 bg-linear-to-r from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 text-white px-5 py-2.5 rounded-full font-semibold text-sm shadow-lg shadow-purple-500/25 hover:shadow-purple-500/50 hover:scale-105 transition-all duration-300 group"
+            className="hidden md:inline-flex items-center gap-1.5 bg-accent hover:bg-accent-strong text-white px-5 py-2.5 rounded-full font-semibold text-sm shadow-lg shadow-accent/25 hover:shadow-accent/50 hover:scale-105 transition-all duration-300 group"
           >
             Hire Me
             <ArrowUpRight
@@ -113,7 +104,7 @@ export default function Navbar() {
               style={{ animationDelay: `${i * 50}ms` }}
               className={`animate-fade-down font-medium text-base py-3 px-4 rounded-xl transition-all ${
                 active === link.id
-                  ? "text-white bg-purple-500/15"
+                  ? "text-white bg-accent/15"
                   : "text-gray-400 hover:text-white hover:bg-white/5"
               }`}
             >
@@ -123,7 +114,7 @@ export default function Navbar() {
           <a
             href="#contact"
             onClick={() => setIsOpen(false)}
-            className="bg-linear-to-r from-violet-600 to-fuchsia-600 text-white px-5 py-3 rounded-xl font-semibold text-center mt-2 shadow-lg shadow-purple-500/25 transition-all"
+            className="bg-accent text-white px-5 py-3 rounded-xl font-semibold text-center mt-2 shadow-lg shadow-accent/25 transition-all"
           >
             Hire Me
           </a>
