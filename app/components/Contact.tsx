@@ -3,7 +3,6 @@
 import { useState } from "react";
 import {
   Mail,
-  Phone,
   MapPin,
   Send,
   Github,
@@ -21,12 +20,6 @@ const contactInfo = [
     label: "Email",
     value: site.email,
     href: `mailto:${site.email}`,
-  },
-  {
-    icon: Phone,
-    label: "Phone",
-    value: site.phone,
-    href: site.phoneHref,
   },
   {
     icon: MapPin,
