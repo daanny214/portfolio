@@ -27,7 +27,7 @@ const bebasNeue = Bebas_Neue({
 export const metadata: Metadata = {
   title: "Daniel Isiyemi — Web & Mobile Developer",
   description:
-    "Web & Mobile Application Developer based in Lagos, Nigeria. I build cross-platform mobile apps with React Native and modern web applications with Next.js. Available for freelance & full-time roles.",
+    "Mobile & full-stack developer in Lagos, Nigeria. I build React Native apps, the Supabase and Python backends behind them, and AI tools for small businesses. Available for freelance & full-time roles.",
   keywords: [
     "Daniel Isiyemi",
     "Web Developer",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Daniel Isiyemi — Web & Mobile Developer",
     description:
-      "Building cross-platform mobile apps with React Native and modern web applications with Next.js.",
+      "React Native apps, Supabase and Python backends, and AI tools for small businesses.",
     type: "website",
   },
 };
