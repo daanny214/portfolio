@@ -4,7 +4,7 @@ My personal portfolio website showcasing my work as a Web & Mobile Developer.
 
 ## 🚀 Live Demo
 
-[View Portfolio](https://portfolio-daanny214.vercel.app) \_(will update after deployment)
+[View Portfolio](https://dannny.vercel.app)
 
 ## 🚀 Getting Started
 
