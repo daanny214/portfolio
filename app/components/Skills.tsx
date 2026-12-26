@@ -31,12 +31,12 @@ const technologies = [
   {
     category: "Backend",
     icon: Server,
-    items: ["Node.js", "Express", "REST APIs", "Firebase"],
+    items: ["Node.js", "Supabase", "PostgreSQL", "FastAPI", "REST APIs", "Firebase"],
   },
   {
     category: "Tools",
     icon: Wrench,
-    items: ["Git", "GitHub", "Figma", "AI"],
+    items: ["Git", "GitHub", "Figma", "Python", "pandas", "Gemini"],
   },
 ];
 
