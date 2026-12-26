@@ -8,7 +8,6 @@ import {
   Send,
   Github,
   Linkedin,
-  Twitter,
   CheckCircle2,
   AlertCircle,
 } from "lucide-react";
@@ -40,7 +39,6 @@ const contactInfo = [
 const socials = [
   { icon: Github, label: "GitHub", href: site.github },
   { icon: Linkedin, label: "LinkedIn", href: site.linkedin },
-  { icon: Twitter, label: "Twitter", href: site.twitter },
 ];
 
 const inputClasses =

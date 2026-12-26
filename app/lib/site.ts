@@ -7,7 +7,5 @@ export const site = {
   location: "Lagos, Nigeria",
   github: "https://github.com/daanny214",
   linkedin: "https://linkedin.com/in/daniel-isiyemi-b81954253",
-  // TODO: replace with your real Twitter/X profile URL
-  twitter: "https://twitter.com/yourusername",
 };
 

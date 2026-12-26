@@ -1,7 +1,6 @@
 import {
   Github,
   Linkedin,
-  Twitter,
   Mail,
   Code2,
   Coffee,
@@ -20,7 +19,6 @@ const navLinks = [
 const socials = [
   { icon: Github, href: site.github, label: "GitHub" },
   { icon: Linkedin, href: site.linkedin, label: "LinkedIn" },
-  { icon: Twitter, href: site.twitter, label: "Twitter" },
   { icon: Mail, href: `mailto:${site.email}`, label: "Email" },
 ];
 
