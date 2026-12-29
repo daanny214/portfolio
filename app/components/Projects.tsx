@@ -30,7 +30,7 @@ const projects = [
     description:
       "A messaging app I'm building solo, end to end. Real-time chat that never loses, duplicates or reorders a message, read receipts and online status, photos, videos and documents, group chats of up to 32 people with admins, block and report, and push notifications. Every rule that has to be safe lives in the database (Postgres row-level security, checked by 150 automated tests).",
     icon: MessagesSquare,
-    image: "",
+    image: "/projects/9jagram.png",
     gradient: "from-emerald-500 via-green-600 to-emerald-900",
     tags: ["React Native", "Expo", "Supabase", "PostgreSQL", "TypeScript"],
     github: "",
