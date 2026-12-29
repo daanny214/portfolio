@@ -3,19 +3,6 @@ import { FileText, Github, Info, Linkedin, Mail, Play } from "lucide-react";
 import Reveal from "./Reveal";
 import { site } from "../lib/site";
 
-const marqueeTech = [
-  "React Native",
-  "Expo",
-  "TypeScript",
-  "Next.js",
-  "Supabase",
-  "PostgreSQL",
-  "Python",
-  "pandas",
-  "FastAPI",
-  "Git",
-];
-
 export default function Hero() {
   return (
     <section
@@ -120,20 +107,6 @@ export default function Hero() {
         </Reveal>
       </div>
 
-      {/* Tech marquee */}
-      <div className="relative z-10 marquee overflow-hidden border-y border-white/5 bg-black/60 py-4 mask-[linear-gradient(to_right,transparent,black_15%,black_85%,transparent)]">
-        <div className="marquee-track flex w-max items-center gap-10">
-          {[...marqueeTech, ...marqueeTech].map((tech, i) => (
-            <span
-              key={`${tech}-${i}`}
-              className="flex items-center gap-10 font-hero text-xl tracking-wider text-gray-500"
-            >
-              {tech}
-              <span className="w-1.5 h-1.5 rotate-45 bg-accent/60" />
-            </span>
-          ))}
-        </div>
-      </div>
     </section>
   );
 }
