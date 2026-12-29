@@ -13,7 +13,7 @@ import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
 
 const stats = [
-  { label: "Years Experience", value: 1, suffix: "+" },
+  { label: "Years Experience", value: 3, suffix: "+" },
   { label: "Apps Built", value: 5, suffix: "+" },
   { label: "Happy Clients", value: 3, suffix: "" },
   { label: "Technologies", value: 10, suffix: "+" },
@@ -110,8 +110,8 @@ export default function About() {
             </h3>
 
             <p className="text-gray-400 mb-5 leading-relaxed text-sm sm:text-base">
-              I&apos;m Daniel, a passionate Web & Mobile Developer with over a
-              year of hands-on experience building cross-platform mobile apps
+              I&apos;m Daniel, a passionate Web & Mobile Developer with 3 years
+              of hands-on experience building cross-platform mobile apps
               with React Native and modern web applications with Next.js. I
               enjoy turning ideas into clean, performant and user-friendly
               products that solve real problems.
